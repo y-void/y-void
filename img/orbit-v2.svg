@@ -5,7 +5,7 @@
   <linearGradient id="disk" x1="0" x2="1"><stop offset="0" stop-color="#eeb98b" stop-opacity="0"/><stop offset="0.3" stop-color="#f6dac1"/><stop offset="0.5" stop-color="#f4ebe1"/><stop offset="0.7" stop-color="#f6dac1"/><stop offset="1" stop-color="#edb17d" stop-opacity="0"/></linearGradient>
   <filter id="pg" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   <filter id="soft"><feGaussianBlur stdDeviation="2.5"/></filter>
-  <clipPath id="frente"><rect x="340" y="230" width="220" height="30"/></clipPath>
+  <clipPath id="frente"><rect x="340" y="230" width="220" height="30" transform="rotate(-12 450 230)"/></clipPath>
 </defs>
 <rect width="900" height="460" rx="14" fill="url(#bg2)"/>
 <circle cx="699.2" cy="261.1" r="0.5" fill="#f4ebe1" opacity="0.82"><animate attributeName="opacity" values="0.82;0.12;0.82" dur="2.6s" begin="3.8s" repeatCount="indefinite"/></circle>
@@ -142,6 +142,7 @@
 <ellipse cx="450.0" cy="230.0" rx="95" ry="14" fill="none" stroke="url(#disk)" stroke-width="5" filter="url(#soft)" transform="rotate(-12 450.0 230.0)"/>
 <ellipse cx="450.0" cy="230.0" rx="95" ry="14" fill="none" stroke="url(#disk)" stroke-width="2" transform="rotate(-12 450.0 230.0)" stroke-dasharray="150 400"><animate attributeName="stroke-dashoffset" values="0;-550" dur="4s" repeatCount="indefinite"/></ellipse>
 <circle cx="450.0" cy="230.0" r="34" fill="#000"/>
+<circle cx="450.0" cy="230.0" r="35.5" fill="none" stroke="#f4ebe1" stroke-width="1.4" opacity="0.85"/>
 <ellipse cx="450.0" cy="230.0" rx="95" ry="14" fill="none" stroke="url(#disk)" stroke-width="5" filter="url(#soft)" transform="rotate(-12 450.0 230.0)" clip-path="url(#frente)"/>
 <ellipse cx="450.0" cy="230.0" rx="95" ry="14" fill="none" stroke="url(#disk)" stroke-width="2" transform="rotate(-12 450.0 230.0)" stroke-dasharray="150 400" clip-path="url(#frente)"><animate attributeName="stroke-dashoffset" values="0;-550" dur="4s" repeatCount="indefinite"/></ellipse>
 <ellipse cx="450.0" cy="230.0" rx="150" ry="62" fill="none" stroke="#391839" stroke-width="1" stroke-dasharray="3 6" transform="rotate(-12 450.0 230.0)"/>
