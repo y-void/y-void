@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="36" viewBox="0 0 1200 36">
 <defs>
-  <linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#4f7bff" stop-opacity="0"/><stop offset="0.5" stop-color="#9fc6ff" stop-opacity="0.6"/><stop offset="1" stop-color="#00e5ff" stop-opacity="0"/></linearGradient>
-  <linearGradient id="tail" x1="0" x2="1"><stop offset="0" stop-color="#bfe3ff" stop-opacity="0"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+  <linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#e9a365" stop-opacity="0"/><stop offset="0.5" stop-color="#f3cdab" stop-opacity="0.6"/><stop offset="1" stop-color="#ce6324" stop-opacity="0"/></linearGradient>
+  <linearGradient id="tail" x1="0" x2="1"><stop offset="0" stop-color="#f6dac1" stop-opacity="0"/><stop offset="1" stop-color="#f4ebe1"/></linearGradient>
   <filter id="gl" x="-50%" y="-300%" width="200%" height="700%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 <line x1="0" y1="18" x2="1200" y2="18" stroke="url(#ln)" stroke-width="1"/>

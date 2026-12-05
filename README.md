@@ -38,8 +38,9 @@ When the tool I need doesn't exist yet, I don't wait for it. I build it, with **
 
 <p align="center">
   <img src="img/badge-discord.svg" height="28" alt="Discord: 𝕍∅𝕚𝕕" />
-  <img src="https://img.shields.io/badge/status-orbiting-2f7bff?style=for-the-badge&labelColor=05050e" alt="status: orbiting" />
-  <img src="https://img.shields.io/badge/co--pilot-Claude-d97757?style=for-the-badge&labelColor=05050e" alt="co-pilot: Claude" />
+  <img src="https://img.shields.io/badge/status-into_the_void-b5541c?style=for-the-badge&labelColor=0a0508" alt="status: into the void" />
+  <img src="https://img.shields.io/badge/co--pilot-Claude-d97757?style=for-the-badge&labelColor=0a0508" alt="co-pilot: Claude" />
+  <img src="https://img.shields.io/badge/soundtrack-Black_Sabbath_1970--78-6b2d5c?style=for-the-badge&labelColor=0a0508" alt="soundtrack: Black Sabbath 1970-78" />
 </p>
 
 <br/>
